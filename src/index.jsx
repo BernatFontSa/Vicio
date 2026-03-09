@@ -9,6 +9,8 @@ import 'onsenui/css/onsen-css-components.css';
 import './style.css'
 
 import Editor from './editor'
+import Home from './Home'
+import Vicio from './Vicio'
 
 import Test from './editor/test/001/index.jsx'
 
@@ -26,6 +28,8 @@ const Layout = () => {
                 element={<Editor />}
               />
               <Route path="/test/*" element={<Test />} />
+              <Route path="/home/*" element={<Home />} />
+              <Route path="/vicio/*" element={<Vicio />} />
             </Routes>
           </BrowserRouter>
     </div>
